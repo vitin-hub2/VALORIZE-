@@ -1,0 +1,6 @@
+{
+  "name": "Valorize Premium - SEO & AdSense Suite",
+  "description": "Portal financeiro premium integrado ao simulador de artigos SEO de alto RPM com gerador de conteúdo inteligente alimentado por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

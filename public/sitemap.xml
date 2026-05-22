@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Página Principal / Landing Page sênior -->
+  <url>
+    <loc>https://valorizepremium.com.br/</loc>
+    <lastmod>2026-05-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- Artigo Evergreen de R$ 100 Mil Reais -->
+  <url>
+    <loc>https://valorizepremium.com.br/como-investir-100-mil-reais-para-viver-de-renda-passiva</loc>
+    <lastmod>2026-05-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
